@@ -11,4 +11,4 @@ I'll start the list, which is by no means comprehensive.
 
 If you're thinking, "Those are easy goals, I already did most of them", you're probably right. But realistically, this is what I know I can accomplish in the next few days while I'm out of town. If I can do more I will. (The friend I'm visiting is actually a decent programmer and she has some very good programmer friends, so I might get some help). 
 
-Beyond that, I think it would be reasonable to complete the **System setup and initialisation** from **&sect; 2.1.3. Required program capabilities** by next Friday.
+Beyond that, I think it would be reasonable to set a goal of completing the **System setup and initialisation** from **&sect; 2.1.3. Required program capabilities** by next Friday. 
