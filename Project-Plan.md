@@ -10,3 +10,5 @@ I'll start the list, which is by no means comprehensive.
 1. If possible, work through some of the equations analytically to get an idea of the expected outcome of our simulation. 
 
 If you're thinking, "Those are easy goals, I already did most of them", you're probably right. But realistically, this is what I know I can accomplish in the next few days while I'm out of town. If I can do more I will. (The friend I'm visiting is actually a decent programmer and she has some very good programmer friends, so I might get some help). 
+
+Beyond that, I think it would be reasonable to complete the **System setup and initialisation** from **&sect; 2.1.3. Required program capabilities** by next Friday.
